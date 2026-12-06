@@ -1,0 +1,1 @@
+Sorry letter website for Alishba Sheikh. Upload index.html to the root of your GitHub Pages repository. Standalone HTML, no assets needed.
